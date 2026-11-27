@@ -1,0 +1,6 @@
+{
+  "name": "Gemini 4 Nexus & Ecosystem Studio",
+  "description": "Comprehensive model explorer, cost estimator, intelligent model selector, and live playground for Gemini 4 Hydrogen, Neon, Carbon, and Flash models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
